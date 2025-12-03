@@ -1,0 +1,243 @@
+/* Base Font Size for Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #000;
+    background: #fff;
+    font-size: 9.55px; /* Reduced by 0.20px from 9.75px */
+}
+
+/* Container Settings */
+.container {
+    width: 100%;
+    max-width: 21cm;
+    margin: auto;
+    padding: 0.5cm;
+    box-sizing: border-box;
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    margin-bottom: 0.4cm;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24.05px; /* Reduced by 0.20px from 24.25px */
+}
+
+header p {
+    margin: 0.1em 0;
+    font-size: 11.55px; /* Reduced by 0.20px from 11.75px */
+}
+
+header a {
+    text-decoration: none;
+    color: #000;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+main {
+    line-height: 1.2;
+}
+
+.columns {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-column, .right-column {
+    width: 48%;
+}
+
+/* About Me Section */
+.about-me {
+    margin-bottom: 0.6em;
+}
+
+.about-me h2 {
+    font-size: 15.05px; /* Reduced by 0.20px from 15.25px */
+    border-bottom: 1px solid #000;
+    padding-bottom: 0.3em;
+    margin-bottom: 0.4em;
+}
+
+.about-me p {
+    font-size: 11.05px; /* Reduced by 0.20px from 11.25px */
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* General Section Styling */
+section {
+    margin-bottom: 0.3em;
+}
+
+section h2 {
+    border-bottom: 1px solid #000;
+    padding-bottom: 0.5em;
+    margin-bottom: 0.4em;
+    font-size: 15.05px; /* Reduced by 0.20px from 15.25px */
+}
+
+/* List Styling */
+ul {
+    padding-left: 1.2em;
+    font-size: 11.05px; /* Reduced by 0.20px from 11.25px */
+}
+
+/* Job, Education, and Volunteering Items */
+.job, .education-item, .volunteering-columns, .project {
+    margin-bottom: 0.4em;
+}
+
+.job h3, .education-item h3, .volunteering-columns h3, .project h3 {
+    margin: 0;
+    font-size: 12.80px; /* Reduced by 0.20px from 13.00px */
+}
+
+.job p, .education-item p, .volunteering-columns p, .project p, 
+.language-skills-columns p, .skills .column p, ul {
+    font-size: 11.05px; /* Reduced by 0.20px from 11.25px */
+    margin: 0.2em 0;
+}
+
+/* Language Skills and Volunteering Columns */
+.language-skills-columns, .volunteering-columns {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.language-skills-columns .column, .volunteering-columns .column {
+    width: 48%;
+    margin-bottom: 0.6em;
+}
+
+.language-skills-columns p {
+    font-size: 11.05px; /* Reduced by 0.20px from 11.25px */
+}
+
+.note {
+    font-size: 11.05px; /* Reduced by 0.20px from 11.25px */
+}
+
+/* Skills Section */
+.skills {
+    margin-bottom: 0.4em;
+}
+
+.skills h2 {
+    border-bottom: 1px solid #000;
+    padding-bottom: 0.5em;
+    margin-bottom: 0.4em;
+    font-size: 15.05px; /* Reduced by 0.20px from 15.25px */
+}
+
+.skills .column {
+    width: 100%;
+    font-size: 11.05px; /* Reduced by 0.20px from 11.25px */
+    margin-bottom: 0.3em;
+}
+
+.skills p {
+    margin: 0;
+}
+
+.skills strong {
+    font-weight: bold;
+}
+
+/* Aligning location, date, and company details */
+.job .details, .education-item .details {
+    font-size: 11.05px; /* Reduced by 0.20px from 11.25px */
+    margin-bottom: 0.2em;
+}
+
+.job .details p, .education-item .details p {
+    margin: 0;
+    text-align: left;
+}
+
+/* Add margin below each job entry */
+.job {
+    margin-bottom: 0.3em;
+}
+
+.job h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.job-dates {
+    font-size: 0.70em; /* Reduced by 0.10em from 0.75em */
+    color: #080808;
+}
+
+/* Style for the references span */
+.references {
+    display: inline;
+    font-size: 0.70em; /* Reduced by 0.10em from 0.75em */
+}
+
+/* Style for the email links */
+.references a {
+    color: #1a73e8;
+    text-decoration: none;
+    margin-right: 0.5em;
+}
+
+/* Remove margin from the last link */
+.references a:last-child {
+    margin-right: 0; 
+}
+
+/* Optional: Add hover effect for the links */
+.references a:hover {
+    text-decoration: underline;
+}
+
+/* Volunteering Section */
+.volunteering {
+    margin-bottom: 0.5em;
+}
+
+.volunteering-item {
+    margin-bottom: 0.3em;
+}
+
+.volunteering-item h3 {
+    margin: 0.1em 0;
+    font-size: 12.80px; /* Reduced by 0.20px from 13.00px */
+}
+
+.volunteering-item p {
+    font-size: 11.05px; /* Reduced by 0.20px from 11.25px */
+    margin: 0.1em 0;
+}
+
+/* Optional: You can also add a class to handle specific spacing adjustments */
+.volunteering-item .details {
+    margin-bottom: 0.2em;
+}
+
+@media print {
+    body {
+        margin: 0;
+    }
+
+    .container {
+        padding: 0;
+        width: 100%;
+    }
+
+    @page {
+        margin: 1cm;
+    }
+}
